@@ -40,11 +40,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-### My Coding Profiles
 
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/yourusername/)
-[![SkillRack](https://img.shields.io/badge/SkillRack-0E76A8?style=for-the-badge&logo=skillshare&logoColor=white)](https://skillrack.com/yourusername/)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/yourusername/)
 
 ### 💻 I Code In
 <p align="left">
